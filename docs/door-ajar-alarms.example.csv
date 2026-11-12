@@ -1,0 +1,4 @@
+door_name,sensor_id,sensor_mac,alarm_name,console,trigger,action,push_text_note,webhook_id,webhook_url
+Front entry left,SENSOR_ID_1,AA:BB:CC:DD:EE:01,Door held open — Front entry left,https://NVR_IP/protect/alarms,Webhook,Push notification,Alarm name is what shows in UniFi app — keep door name in alarm_name,,
+Front entry right,SENSOR_ID_2,AA:BB:CC:DD:EE:02,Door held open — Front entry right,https://NVR_IP/protect/alarms,Webhook,Push notification,Alarm name is what shows in UniFi app — keep door name in alarm_name,,
+Side entrance,SENSOR_ID_3,AA:BB:CC:DD:EE:03,Door held open — Side entrance,https://NVR_IP/protect/alarms,Webhook,Push notification,Alarm name is what shows in UniFi app — keep door name in alarm_name,,

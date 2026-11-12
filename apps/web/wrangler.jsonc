@@ -1,0 +1,37 @@
+{
+  "name": "unifi-alarm-manager-pro",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-08-26",
+  "compatibility_flags": ["nodejs_compat"],
+  // Set your Cloudflare account_id, or omit and use wrangler whoami / CLOUDFLARE_ACCOUNT_ID
+  // "account_id": "YOUR_CLOUDFLARE_ACCOUNT_ID",
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  // Optional custom domain — replace with your hostname after DNS is ready
+  // "routes": [
+  //   {
+  //     "pattern": "alarm.example.com",
+  //     "custom_domain": true
+  //   }
+  // ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "unifi-alarm-manager-pro",
+      // Create once: wrangler d1 create unifi-alarm-manager-pro
+      "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "vars": {
+    // LAN URL of the Pi gateway (staff on site Wi‑Fi). Remote play uses Ably/D1 instead.
+    "GATEWAY_URL": "http://alarm-gw.local:8787",
+    "BELL_ACTIONS": "bells.first:First bell,bells.second:Second bell",
+    "EVACUATE_ACTIONS": "evacuate.code_red:Code Red — Evacuate,evacuate.code_blue:Code Blue — Lockdown"
+  }
+}

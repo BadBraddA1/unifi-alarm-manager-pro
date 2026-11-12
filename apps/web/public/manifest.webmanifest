@@ -1,0 +1,22 @@
+{
+  "name": "UniFi Alarm Manager Pro",
+  "short_name": "Alarm Pro",
+  "description": "PIN-gated bells, emergency codes, doorbell, and door-held-open for UniFi Protect AI speakers",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f1419",
+  "theme_color": "#0f1419",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

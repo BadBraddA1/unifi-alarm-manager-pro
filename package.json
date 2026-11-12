@@ -1,0 +1,19 @@
+{
+  "name": "unifi-alarm-manager-pro",
+  "private": false,
+  "version": "0.1.0",
+  "packageManager": "pnpm@11.1.3",
+  "scripts": {
+    "dev": "pnpm --filter @uamp/web dev",
+    "deploy": "pnpm --filter @uamp/web deploy",
+    "dev:gateway": "pnpm --filter @uamp/gateway dev",
+    "build:gateway": "pnpm --filter @uamp/gateway build",
+    "db:migrate": "pnpm --filter @uamp/web db:migrate"
+  },
+  "description": "White-label UniFi Protect AI speaker alarm stack \u2014 bells, emergency codes, doorbell, door held-open, Talk PA",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BadBraddA1/unifi-alarm-manager-pro.git"
+  }
+}
