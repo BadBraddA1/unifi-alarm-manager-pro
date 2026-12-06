@@ -41,4 +41,4 @@ Door-ajar Talk calls may speak door names. Named PCM clips and Pushover titles s
 
 ## Disclosure
 
-If you find a vulnerability in this project, open a private advisory or email the maintainer listed on the GitHub repo — don’t file a public issue with exploit details.
+If you find a vulnerability in this project, email **Hello@Braddcorp.com**. Do not file a public issue with exploit details. See the root [SECURITY.md](../SECURITY.md) for the full policy.
