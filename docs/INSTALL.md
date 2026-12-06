@@ -7,7 +7,7 @@ End-to-end setup for a **new site**. Do the Pi first so speaker tests work befor
 - [ ] Protect NVR IP + local admin (or Integration API key)
 - [ ] List of AI speaker IDs (Protect → Devices → each speaker → copy ID from URL/API)
 - [ ] Audio files: bell, Code Red, Code Blue, All clear, doorbell tone/voice, optional test tone
-- [ ] Cloudflare account + domain (or `*.workers.dev`)
+- [ ] Cloudflare account + a custom domain (do not use a public Worker preview hostname in production)
 - [ ] Optional: UniFi Talk console IP + third-party SIP extension
 - [ ] Optional: Ably app for remote play
 - [ ] Optional: Pushover app for door-ajar
