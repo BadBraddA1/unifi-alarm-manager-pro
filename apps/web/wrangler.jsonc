@@ -5,8 +5,8 @@
   "compatibility_flags": ["nodejs_compat"],
   // Set your Cloudflare account_id, or omit and use wrangler whoami / CLOUDFLARE_ACCOUNT_ID
   // "account_id": "YOUR_CLOUDFLARE_ACCOUNT_ID",
-  "workers_dev": true,
-  "preview_urls": true,
+  "workers_dev": false,
+  "preview_urls": false,
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",
